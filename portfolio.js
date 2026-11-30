@@ -262,6 +262,7 @@ const PROJETOS = [
   }
 
   function atualizar() {
+    if (!topos.length) return; // ainda não mediu (o portfólio está longe da tela)
     cartoes.forEach((cartao, i) => {
       const proximo = cartoes[i + 1];
       if (!proximo) return;
@@ -279,7 +280,13 @@ const PROJETOS = [
     agendado = true;
     requestAnimationFrame(() => { agendado = false; atualizar(); });
   }, { passive: true });
-  window.addEventListener('resize', medir);
-  medir();
+  window.addEventListener('resize', () => { if (topos.length) medir(); });
+  // Só mede quando o portfólio chega perto da tela: medir logo ao abrir obrigava o navegador
+  // a calcular a página inteira antes de mostrar o topo (deixava o carregamento lento)
+  new IntersectionObserver((entradas, observador) => {
+    if (!entradas[0].isIntersecting) return;
+    observador.disconnect();
+    medir();
+  }, { rootMargin: '100% 0px' }).observe(pilha);
   } // fim do montar
 })();

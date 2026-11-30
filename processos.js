@@ -171,9 +171,15 @@ const ETAPAS = [
     requestAnimationFrame(animar);
   }
 
-  window.addEventListener('scroll', comecar, { passive: true });
-  new ResizeObserver(comecar).observe(lista); // tela mudou de tamanho ou o idioma mudou o tamanho dos textos
-  calcularAlvos().forEach((alvo, i) => { atual[i] = alvo; }); // ao abrir a página, já começa na posição certa
-  desenhar();
+  // Só começa quando a lista chega perto da tela: medir logo ao abrir obrigava o navegador
+  // a calcular a página inteira antes de mostrar o topo (deixava o carregamento lento)
+  new IntersectionObserver((entradas, observador) => {
+    if (!entradas[0].isIntersecting) return;
+    observador.disconnect();
+    calcularAlvos().forEach((alvo, i) => { atual[i] = alvo; }); // já começa na posição certa
+    desenhar();
+    window.addEventListener('scroll', comecar, { passive: true });
+    new ResizeObserver(comecar).observe(lista); // tela mudou de tamanho ou o idioma mudou o tamanho dos textos
+  }, { rootMargin: '100% 0px' }).observe(lista);
   }
 })();

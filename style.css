@@ -1,10 +1,11 @@
 /* fonte Altone: os arquivos ficam na pasta fontes/ */
-@font-face{font-family:'Altone';src:url("fontes/Altone-Light.ttf") format("truetype");font-weight:300;font-display:swap}
-@font-face{font-family:'Altone';src:url("fontes/Altone-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:'Altone';src:url("fontes/Altone-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
-@font-face{font-family:'Altone';src:url("fontes/Altone-RegularOblique.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:'Altone';src:url("fontes/Altone-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
-@font-face{font-family:'Altone';src:url("fontes/Altone-ExtraBold.ttf") format("truetype");font-weight:800;font-display:swap}
+/* fontes: .woff2 (cerca de 1/3 do tamanho) primeiro; o .ttf fica de reserva para navegadores antigos */
+@font-face{font-family:'Altone';src:url("fontes/Altone-Light.woff2") format("woff2"),url("fontes/Altone-Light.ttf") format("truetype");font-weight:300;font-display:swap}
+@font-face{font-family:'Altone';src:url("fontes/Altone-Regular.woff2") format("woff2"),url("fontes/Altone-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:'Altone';src:url("fontes/Altone-Medium.woff2") format("woff2"),url("fontes/Altone-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:'Altone';src:url("fontes/Altone-RegularOblique.woff2") format("woff2"),url("fontes/Altone-RegularOblique.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Altone';src:url("fontes/Altone-Bold.woff2") format("woff2"),url("fontes/Altone-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:'Altone';src:url("fontes/Altone-ExtraBold.woff2") format("woff2"),url("fontes/Altone-ExtraBold.ttf") format("truetype");font-weight:800;font-display:swap}
 
 :root{
   /* ===== DESIGN TOKENS: use sempre estas variáveis (site e painel /gestao) ===== */
@@ -2904,3 +2905,7 @@ video.fp-bloco{background:var(--preto);width:auto;max-width:100%;max-height:88vh
 @media(max-width:768px){
   .lp .sp-quem{padding:88px 6vw 24px}
 }
+
+/* desempenho: o navegador só monta estas seções quando chegam perto da tela (o visual não muda).
+   contain-intrinsic-size: altura aproximada de cada uma enquanto não foi montada (o "auto" guarda a real depois) */
+.lp #para-quem,.lp #feedbacks,.lp #atuacao,.lp #fundador,.lp #perguntas,.lp .rodape{content-visibility:auto;contain-intrinsic-size:auto 900px}

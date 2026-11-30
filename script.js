@@ -27,7 +27,8 @@ function acompanhar(ms = 800) {
 
 window.addEventListener('scroll', checarFundoWhats, { passive: true });
 window.addEventListener('resize', checarFundoWhats);
-checarFundoWhats();
+// a primeira conferência espera a página terminar de carregar (medir antes atrasava a abertura)
+window.addEventListener('load', () => requestAnimationFrame(checarFundoWhats));
 
 // Carrossel infinito (só na home): os painéis ficam lado a lado e as setas deslizam entre eles.
 // Uma cópia do último painel vai antes do primeiro, e uma cópia do primeiro vai depois do último.
@@ -112,13 +113,16 @@ if (trilho) {
   const carrossel = document.querySelector('.carrossel');
   let timerAutomatico = null;
   let mouseSobre = false;
+  // o carrossel só troca sozinho quando está na tela (longe dela, trocar só gastava processamento)
+  let carrosselNaTela = false;
+  new IntersectionObserver(es => { carrosselNaTela = es[0].isIntersecting; }).observe(carrossel);
 
   // Zera a contagem e começa de novo, a não ser que o mouse esteja em cima do carrossel
   function iniciarAutomatico() {
     clearInterval(timerAutomatico);
     if (menosMovimento || mouseSobre) return;
     timerAutomatico = setInterval(() => {
-      if (document.hidden) return; // não troca com a aba do navegador em segundo plano
+      if (document.hidden || !carrosselNaTela) return; // não troca com a aba em segundo plano nem fora da tela
       ir(atual + 1);
       acompanhar();
     }, TEMPO_AUTOMATICO);
@@ -219,18 +223,21 @@ function iniciarOndas(canvas) {
   }
 
   // Acompanha o tamanho do hero. O limite de 1.5 evita pesar em telas de alta densidade.
+  // O canvas tem um limite de pontos: no celular e tablet (até 1024px), ONDAS_PONTOS_CELULAR; no computador,
+  // ONDAS_PONTOS_COMPUTADOR (antes não tinha limite, e na landing page o fundo de baixo ficou com ~10.000px
+  // de altura: eram milhões de pontos redesenhados a cada quadro, o que travava a página).
   // Celular e tablet (até 1024px): o canvas tem no máximo ONDAS_PONTOS_CELULAR pontos. Nas páginas compridas
   // ele cobre a seção inteira (milhares de pixels de altura) e redesenhar tudo a cada quadro pesava muito
   // no celular. As ondas são suaves e ficam bem apagadas, então a resolução menor não aparece:
   // o navegador estica o canvas para o tamanho da seção. No computador nada muda.
   const ONDAS_PONTOS_CELULAR = 500000;
+  const ONDAS_PONTOS_COMPUTADOR = 1500000;
   const telaPequena = matchMedia('(max-width: 1024px)');
   function ajustarTamanho() {
     let densidade = Math.min(devicePixelRatio, 1.5);
     const area = canvas.clientWidth * canvas.clientHeight;
-    if (telaPequena.matches && area * densidade * densidade > ONDAS_PONTOS_CELULAR) {
-      densidade = Math.sqrt(ONDAS_PONTOS_CELULAR / area);
-    }
+    const limite = telaPequena.matches ? ONDAS_PONTOS_CELULAR : ONDAS_PONTOS_COMPUTADOR;
+    if (area * densidade * densidade > limite) densidade = Math.sqrt(limite / area);
     canvas.width = Math.round(canvas.clientWidth * densidade);
     canvas.height = Math.round(canvas.clientHeight * densidade);
     gl.viewport(0, 0, canvas.width, canvas.height);
@@ -270,7 +277,16 @@ function iniciarOndas(canvas) {
   };
   imagem.src = 'IMG/HERO.webp';
 }
-document.querySelectorAll('.hero-ondas').forEach(iniciarOndas); // hero e fundo das seções de baixo
+// hero: liga na hora. Fundo das seções de baixo: só liga quando chega perto da tela
+// (ligar as duas ao abrir a página atrasava o carregamento, principalmente no celular)
+document.querySelectorAll('.hero-ondas').forEach(canvas => {
+  if (canvas.closest('.hero')) return iniciarOndas(canvas);
+  new IntersectionObserver((entradas, observador) => {
+    if (!entradas[0].isIntersecting) return;
+    observador.disconnect();
+    iniciarOndas(canvas);
+  }, { rootMargin: '50% 0px' }).observe(canvas);
+});
 
 // Cometas do fundo: cada um percorre um trecho de curva, some e volta em outra rota sorteada.
 const COMETA_VELOCIDADE = 380;       // velocidade média, em pixels por segundo: maior = mais rápido
