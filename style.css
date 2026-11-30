@@ -542,7 +542,7 @@ a{color:inherit;text-decoration:none}
   .fb-palco{--abre:4;--vao:10px}
   .fb-cartao{height:450px}
   .fb-dica{
-    display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+    display:inline-flex;align-items:center;justify-self:center;gap:8px;margin-top:-4px;
     font-size:.8rem;color:var(--roxo-claro);
     transition:opacity .4s ease;
   }
