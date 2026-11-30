@@ -2882,3 +2882,14 @@ video.fp-bloco{background:var(--preto);width:auto;max-width:100%;max-height:88vh
   .pv-indice a{display:inline-block;padding:10px 0}
   .pv-indice li{margin-bottom:0}
 }
+
+/* ===== Landing page (body.lp): seções trazidas das páginas Sobre e Soluções ===== */
+.lp{--sp-largura:1200px;--sp-lateral:max(6vw, calc((100vw - var(--sp-largura)) / 2))}
+.lp .sp-etiqueta{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--roxo-claro);margin-bottom:6px}
+.lp .sp-fundador{position:relative;z-index:2;padding:120px var(--sp-lateral)}
+.lp .sp-fundador h2{font-size:clamp(1.5rem,2.4vw,2rem);margin-bottom:24px}
+.lp .sp-fundador-texto > p:not(.sp-etiqueta){max-width:36em;margin-bottom:1.1em}
+.lp .ct-faq{padding-bottom:40px}
+@media(max-width:768px){
+  .lp .sp-fundador{padding:88px 6vw}
+}

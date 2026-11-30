@@ -8,7 +8,7 @@
   <meta name="description" data-i18n-content="meta.descricao" content="Estratégia, design e performance em um único time.">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="lp">
 
   <header class="topo">
     <button class="menu-botao" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-principal">
@@ -140,7 +140,7 @@
       </div>
     </div>
 
-    <!-- SOLUÇÃO + CLIENTES + FEEDBACKS: fundo da hero bem suave, com os cometas passando atrás das três -->
+    <!-- DAQUI ATÉ AS PERGUNTAS: fundo da hero bem suave, com os cometas passando atrás -->
     <div class="fundo-ondas">
     <div class="fundo-camadas" aria-hidden="true">
       <canvas class="hero-ondas"></canvas>
@@ -149,6 +149,45 @@
       <span class="cometa"></span>
       <span class="cometa cometa-2"></span>
     </div>
+
+    <!-- PROBLEMAS (da página Soluções): identificação. As situações passam uma a uma com a rolagem (solucoes.js);
+         o fechamento tem as peças de xadrez com pontos que piscam (solucoes-xadrez.js) -->
+    <section id="desafios" class="so-problemas" aria-labelledby="so-prob-titulo">
+      <!-- ROLETA: a .so-problemas-grade é a "trilha" (o solucoes.js dá a altura dela), e o palco fica preso na tela
+           enquanto a pessoa rola por ela. A situação atual fica grande no centro; a anterior e a próxima, menores, em cartões.
+           Sem o JS, vira uma lista normal. A trilha termina antes do fechamento, então nada fica sobreposto -->
+      <div class="so-problemas-grade">
+      <div class="so-problemas-palco">
+      <div class="so-problemas-topo">
+        <h2 id="so-prob-titulo" data-i18n="so.prob.titulo">Talvez o problema não seja <span class="selecao">falta de esforço.</span></h2>
+        <p data-i18n="so.prob.texto">Você trabalha, investe, atende clientes e mantém sua empresa funcionando. Mas será que tudo está caminhando como poderia?</p>
+      </div>
+
+      <ol class="so-situacoes">
+        <li class="so-situacao"><span class="so-situacao-num" aria-hidden="true">01</span><p data-i18n="so.prob.1">Sua empresa oferece bons produtos, mas <strong>a comunicação não transmite esse valor.</strong></p></li>
+        <li class="so-situacao"><span class="so-situacao-num" aria-hidden="true">02</span><p data-i18n="so.prob.2">Você publica nas redes sociais, mas <strong>não consegue transformar presença em oportunidades.</strong></p></li>
+        <li class="so-situacao"><span class="so-situacao-num" aria-hidden="true">03</span><p data-i18n="so.prob.3">Seu negócio cresceu, mas <strong>sua identidade visual não acompanhou essa evolução.</strong></p></li>
+        <li class="so-situacao"><span class="so-situacao-num" aria-hidden="true">04</span><p data-i18n="so.prob.4">Seus clientes chegam quase sempre por indicação e <strong>você ainda depende disso para vender.</strong></p></li>
+        <li class="so-situacao"><span class="so-situacao-num" aria-hidden="true">05</span><p data-i18n="so.prob.5">Seus concorrentes oferecem produtos parecidos, mas <strong>parecem mais estruturados no digital.</strong></p></li>
+        <li class="so-situacao"><span class="so-situacao-num" aria-hidden="true">06</span><p data-i18n="so.prob.6">As pessoas <strong>têm dificuldade para encontrar informações básicas</strong> sobre a sua empresa.</p></li>
+        <li class="so-situacao"><span class="so-situacao-num" aria-hidden="true">07</span><p data-i18n="so.prob.7">Você investe em anúncios, mas <strong>não existe uma estratégia comercial bem definida</strong> por trás deles.</p></li>
+      </ol>
+      </div>
+      </div>
+
+      <!-- fechamento: frase centralizada em cima das peças de xadrez, que se apagam nas bordas no preto -->
+      <div class="so-fechamento">
+        <p>
+          <span class="so-fechamento-leve" data-i18n="so.prob.fechamento1">Cada negócio tem seus próprios desafios.</span>
+          <strong data-i18n="so.prob.fechamento2">O primeiro passo é entender o&nbsp;que <span class="selecao">realmente precisa mudar.</span></strong>
+        </p>
+        <!-- imagem decorativa atrás da frase. Os pontos dela piscam no canvas por cima (solucoes-xadrez.js) -->
+        <div class="so-xadrez" aria-hidden="true">
+          <img src="IMG/solucoes-xadrez.jpg" alt="" width="3052" height="1710" loading="lazy" decoding="async">
+          <canvas class="so-xadrez-brilho"></canvas>
+        </div>
+      </div>
+    </section>
 
     <!-- SOLUÇÃO -->
     <section id="operacao" class="solucao">
@@ -159,6 +198,38 @@
         <img src="IMG/SETA BOTÃO.svg" alt="">
         <span class="btn-cta-texto" data-i18n="solucao.cta">Quero ter<br>resultado.</span>
       </a>
+    </section>
+
+    <!-- PARA QUEM (da página Soluções): cada perfil se reconhece em um cartão -->
+    <section id="para-quem" class="so-perfis" aria-labelledby="so-perfis-titulo">
+      <h2 id="so-perfis-titulo" data-i18n="so.perfis.titulo">Cada negócio está em um momento.<br><strong>Cada momento exige <span class="selecao">uma solução.</span></strong></h2>
+      <ul class="so-perfis-lista">
+        <li class="so-perfil so-revelar">
+          <!-- ícone: prédio (empresa em funcionamento) -->
+          <span class="perfil-icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V4.5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1V21"/><path d="M15 9h3.5a1 1 0 0 1 1 1v11"/><path d="M8.5 7.5h3M8.5 11.5h3M8.5 15.5h3"/></svg></span>
+          <h3 data-i18n="so.perfis.1.titulo">Empresas em operação</h3>
+          <p data-i18n="so.perfis.1.texto">Negócios que precisam organizar a presença digital, fortalecer a marca e melhorar a comunicação.</p>
+        </li>
+        <li class="so-perfil so-revelar">
+          <!-- ícone: barras subindo com seta (crescimento) -->
+          <span class="perfil-icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M6 21v-4M11 21v-6M16 21v-8"/><path d="M4 11.5 9 7l3 2.5L19 4"/><path d="M15 4h4v4"/></svg></span>
+          <h3 data-i18n="so.perfis.2.titulo">Negócios em crescimento</h3>
+          <p data-i18n="so.perfis.2.texto">Empresas que já têm estrutura, mas precisam evoluir a comunicação, ampliar a presença e encontrar novas oportunidades.</p>
+        </li>
+        <li class="so-perfil so-revelar">
+          <!-- ícone: broto (começo) -->
+          <span class="perfil-icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12c0-4.4 2.9-7 7.5-7 0 4.4-2.9 7-7.5 7z"/><path d="M12 14.5c0-3.4-2.4-5.5-6-5.5 0 3.4 2.4 5.5 6 5.5z"/><path d="M8 21h8"/></svg></span>
+          <h3 data-i18n="so.perfis.3.titulo">Novos negócios</h3>
+          <p data-i18n="so.perfis.3.texto">Marcas que estão começando e precisam construir uma presença profissional desde o início.</p>
+        </li>
+        <li class="so-perfil so-revelar">
+          <!-- ícone: pessoa com uma faísca (marca pessoal) -->
+          <span class="perfil-icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8.5" r="3.5"/><path d="M3.5 20.5c.6-3.7 3.2-5.7 6.5-5.7s5.9 2 6.5 5.7"/><path d="M18.5 2c.3 1.9 1 2.6 2.9 2.9-1.9.3-2.6 1-2.9 2.9-.3-1.9-1-2.6-2.9-2.9 1.9-.3 2.6-1 2.9-2.9z"/></svg></span>
+          <h3 data-i18n="so.perfis.4.titulo">Profissionais e marcas pessoais</h3>
+          <p data-i18n="so.perfis.4.texto">Pessoas que querem fortalecer o posicionamento, comunicar o próprio trabalho e construir autoridade no mercado.</p>
+        </li>
+      </ul>
+      <p class="so-perfis-nota" data-i18n="so.perfis.nota">Esses perfis ajudam a explicar, não a limitar. <strong>Cada projeto é avaliado pela realidade e pela necessidade de quem chega até nós.</strong></p>
     </section>
 
     <!-- CLIENTES: logos em IMG/clientes/. O --h é a altura de cada logo; o script.js faz as cópias da passagem infinita -->
@@ -246,6 +317,32 @@
       </div>
     </section>
 
+    <!-- FUNDADOR (da página Sobre): o rosto por trás da Super -->
+    <section id="fundador" class="sp-fundador">
+      <div class="sp-foto">
+        <img src="IMG/FOTO.Kayky%20Dsgn.webp" data-i18n-alt="pgsobre.fundador.foto" alt="Kayky Naydson, fundador da Super" loading="lazy">
+      </div>
+      <div class="sp-fundador-texto">
+        <p class="sp-etiqueta" data-i18n="pgsobre.fundador.etiqueta">Founder</p>
+        <h2>Kayky Naydson</h2>
+        <p data-i18n="pgsobre.fundador.bio1">Minha trajetória no mercado digital começou a partir do interesse por comunicação, tecnologia e criação. Ainda muito jovem, despertei uma curiosidade sobre os processos por trás da produção de conteúdo, da construção de identidades visuais e da comunicação na internet.</p>
+        <p data-i18n="pgsobre.fundador.bio2">Iniciei minha trajetória profissional aos 12 anos, tive meu primeiro contato com o design aos 14 e, aos 15, comecei a empreender. O que inicialmente era um interesse pelo meio criativo se transformou em uma ocupação profissional e, posteriormente, na construção de um negócio.</p>
+        <p data-i18n="pgsobre.fundador.bio3">Ao longo de mais de seis anos de experiência, ampliei minha atuação para diferentes áreas do marketing digital, desenvolvendo conhecimentos em estratégia, branding, audiovisual, performance e tecnologia. Essa vivência tornou clara uma visão importante: resultados consistentes exigem mais do que boas entregas isoladas. Exigem planejamento, integração de competências e execução orientada a objetivos.</p>
+
+        <div class="sp-botoes">
+          <!-- WhatsApp do Kayky: o mesmo número da Super (55 + DDD + número, só algarismos) -->
+          <a class="btn-cta" href="https://wa.me/5583981665363" target="_blank" rel="noopener" data-i18n-aria-label="pgsobre.fundador.whats-rotulo" aria-label="Falar direto com o Kayky no WhatsApp">
+            <img src="IMG/SETA BOTÃO.svg" alt="">
+            <span class="btn-cta-texto" data-i18n="pgsobre.fundador.whats">Falar comigo<br>direto</span>
+          </a>
+          <a class="sp-btn-secundario" href="https://www.instagram.com/kayky.dsgn/" target="_blank" rel="noopener" data-i18n-aria-label="pgsobre.fundador.instagram-rotulo" aria-label="Instagram do Kayky: @Kayky.dsgn (abre em nova aba)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+            <span>Instagram @Kayky.dsgn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- PROCESSOS: as etapas são criadas pelo processos.js, onde ficam os textos delas -->
     <section id="processos" class="processos">
       <div class="processos-topo">
@@ -253,6 +350,41 @@
         <p data-i18n="processos.texto">Do primeiro diagnóstico à entrega, cada etapa tem objetivos, prazos e responsáveis definidos. Você acompanha a evolução do projeto, sabe o que está sendo feito e quais são os próximos passos. Sem improvisos, sem ruídos e sem surpresas.</p>
       </div>
       <ol class="pc-lista"></ol>
+    </section>
+
+    <!-- PERGUNTAS FREQUENTES (da página Soluções): tira as dúvidas antes da chamada final -->
+    <section id="perguntas" class="ct-faq" aria-labelledby="so-faq-titulo">
+      <h2 id="so-faq-titulo" data-i18n="so.faq.titulo">Antes de começar, algumas respostas.</h2>
+      <div class="ct-perguntas">
+        <details class="ct-pergunta">
+          <summary><h3 data-i18n="so.faq.1.p">A SUPER atende empresas de qualquer segmento?</h3><span class="ct-mais" aria-hidden="true"></span></summary>
+          <p data-i18n="so.faq.1.r">Sim. Trabalhamos com diferentes segmentos e avaliamos cada projeto de acordo com as suas características, necessidades e objetivos.</p>
+        </details>
+        <details class="ct-pergunta">
+          <summary><h3 data-i18n="so.faq.2.p">Preciso contratar todas as especialidades?</h3><span class="ct-mais" aria-hidden="true"></span></summary>
+          <p data-i18n="so.faq.2.r">Não. Você pode contratar uma especialidade individualmente ou desenvolver um projeto que envolva diferentes áreas.</p>
+        </details>
+        <details class="ct-pergunta">
+          <summary><h3 data-i18n="so.faq.3.p">E se eu não souber exatamente do que minha empresa precisa?</h3><span class="ct-mais" aria-hidden="true"></span></summary>
+          <p data-i18n="so.faq.3.r">Não tem problema. Nosso primeiro passo é entender o cenário e identificar quais soluções fazem sentido para o seu negócio.</p>
+        </details>
+        <details class="ct-pergunta">
+          <summary><h3 data-i18n="so.faq.4.p">A SUPER atende empresas de outras cidades?</h3><span class="ct-mais" aria-hidden="true"></span></summary>
+          <p data-i18n="so.faq.4.r">Sim. Nosso atendimento é online, e trabalhamos com projetos em todo o Brasil.</p>
+        </details>
+        <details class="ct-pergunta">
+          <summary><h3 data-i18n="so.faq.5.p">Como funciona o processo de contratação?</h3><span class="ct-mais" aria-hidden="true"></span></summary>
+          <p data-i18n="so.faq.5.r">Tudo começa com uma conversa para entendermos a sua necessidade. A partir disso, avaliamos o projeto, definimos o escopo e apresentamos uma proposta.</p>
+        </details>
+        <details class="ct-pergunta">
+          <summary><h3 data-i18n="so.faq.6.p">Os projetos são personalizados?</h3><span class="ct-mais" aria-hidden="true"></span></summary>
+          <p data-i18n="so.faq.6.r">Sim. Cada proposta considera o contexto, as necessidades e os objetivos de cada negócio.</p>
+        </details>
+        <details class="ct-pergunta">
+          <summary><h3 data-i18n="so.faq.7.p">A SUPER trabalha com projetos pontuais e contratos mensais?</h3><span class="ct-mais" aria-hidden="true"></span></summary>
+          <p data-i18n="so.faq.7.r">Sim. O formato depende da especialidade, do escopo e da necessidade do projeto.</p>
+        </details>
+      </div>
     </section>
     </div>
 
@@ -288,5 +420,7 @@
   <script src="idiomas.js"></script>
   <script src="script.js"></script>
   <script src="mapa.js"></script> <!-- pontos do mapa da seção Atuação -->
+  <script src="solucoes.js"></script> <!-- roleta dos problemas e cartões que surgem com a rolagem -->
+  <script src="solucoes-xadrez.js"></script>  <!-- pontos que piscam nas peças de xadrez -->
 </body>
 </html>
