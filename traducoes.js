@@ -113,7 +113,7 @@ const TRADUCOES = {
     'pgsobre.fundador.bio3': 'Ao longo de mais de seis anos de experiência, ampliei minha atuação para diferentes áreas do marketing digital, desenvolvendo conhecimentos em estratégia, branding, audiovisual, performance e tecnologia. Essa vivência tornou clara uma visão importante: resultados consistentes exigem mais do que boas entregas isoladas. Exigem planejamento, integração de competências e execução orientada a objetivos.',
     'pgsobre.fundador.whats': 'Falar comigo<br>direto',
     'pgsobre.fundador.whats-rotulo': 'Falar direto com o Kayky no WhatsApp',
-    'pgsobre.fundador.instagram-rotulo': 'Instagram do Kayky: @Kayky.dsgn (abre em nova aba)',
+    'pgsobre.fundador.instagram-rotulo': 'Instagram do Kayky: @kayky.naydson (abre em nova aba)',
 
     'pgsobre.atuacao.titulo': 'Onde sua marca estiver,<br>a Super pode chegar.',
     'pgsobre.atuacao.texto': 'Nossa atuação já ultrapassou fronteiras regionais, conectando a Super a empresas e projetos em diferentes partes do Brasil. Com uma operação digital e soluções integradas, estamos preparados para atender novos mercados e construir parcerias em todo o território nacional.',
@@ -497,7 +497,7 @@ const TRADUCOES = {
     'pgsobre.fundador.bio3': 'Over more than six years of experience, I expanded my work into different areas of digital marketing, building knowledge in strategy, branding, audiovisual, performance and technology. This experience made one thing clear: consistent results take more than good one-off deliverables. They take planning, combined skills and goal-oriented execution.',
     'pgsobre.fundador.whats': 'Talk to me<br>directly',
     'pgsobre.fundador.whats-rotulo': 'Talk directly to Kayky on WhatsApp',
-    'pgsobre.fundador.instagram-rotulo': 'Kayky’s Instagram: @Kayky.dsgn (opens in a new tab)',
+    'pgsobre.fundador.instagram-rotulo': 'Kayky’s Instagram: @kayky.naydson (opens in a new tab)',
 
     'pgsobre.atuacao.titulo': 'Wherever your brand is,<br>Super can reach it.',
     'pgsobre.atuacao.texto': 'Our work has already crossed regional borders, connecting Super with companies and projects across different parts of Brazil. With a digital operation and integrated solutions, we are ready to serve new markets and build partnerships throughout the country.',
