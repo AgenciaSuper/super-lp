@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Isotipo_circulo" data-name="Isotipo circulo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1080">
+  <defs>
+    <style>
+      /* Anel de texto e setas girando em volta do raio: mude os 14s para ajustar a velocidade (menor = mais rápido) */
+      .anel {
+        transform-origin: 536.8px 548.4px; /* centro do círculo */
+        animation: girar-anel 14s linear infinite;
+      }
+
+      @keyframes girar-anel {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .anel {
+          animation: none;
+        }
+      }
+
+      .cls-1, .cls-2 {
+        fill: #643cff;
+      }
+
+      .cls-1, .cls-3, .cls-4 {
+        font-family: Altone-SemiBold, Altone;
+        font-size: 54.2px;
+        font-weight: 600;
+      }
+
+      .cls-5 {
+        fill: url(#Gradiente_sem_nome_35);
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome_35" data-name="Gradiente sem nome 35" x1="273.96" y1="548.36" x2="799.52" y2="548.36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#50378b"/>
+      <stop offset="1" stop-color="#643cff"/>
+    </linearGradient>
+  </defs>
+  <g id="_1-2" data-name="1">
+    <g class="anel">
+    <text class="cls-4" transform="translate(536.49 199.85) rotate(1.01)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(552.22 200.18) rotate(3.47)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(567.89 201.17) rotate(5.94)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-3" transform="translate(583.36 202.6) rotate(9.59)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-3" transform="translate(613.33 207.64) rotate(14.79)"><tspan x="0" y="0">o</tspan></text>
+    <text class="cls-3" transform="translate(647.09 216.98) rotate(18.86)"><tspan x="0" y="0">l</tspan></text>
+    <text class="cls-3" transform="translate(662.01 221.79) rotate(22.93)"><tspan x="0" y="0">u</tspan></text>
+    <text class="cls-3" transform="translate(694.16 235.5) rotate(28.49)"><tspan x="0" y="0">ç</tspan></text>
+    <text class="cls-3" transform="translate(724.2 251.87) rotate(34.03)"><tspan x="0" y="0">õ</tspan></text>
+    <text class="cls-3" transform="translate(752.98 271.42) rotate(39.6)"><tspan x="0" y="0">e</tspan></text>
+    <text class="cls-3" transform="translate(779.49 293.57) rotate(44.84)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-3" transform="translate(800.95 315.35) rotate(48.57)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-3" transform="translate(811.41 326.71) rotate(52.81)"><tspan x="0" y="0">d</tspan></text>
+    <text class="cls-3" transform="translate(833.11 356.07) rotate(57.09)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-3" transform="translate(841.91 369.06) rotate(61.4)"><tspan x="0" y="0">g</tspan></text>
+    <text class="cls-3" transform="translate(858.96 401.31) rotate(65.74)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-3" transform="translate(865.51 415.69) rotate(69.09)"><tspan x="0" y="0">t</tspan></text>
+    <text class="cls-3" transform="translate(874.3 438.15) rotate(74.17)"><tspan x="0" y="0">a</tspan></text>
+    <text class="cls-3" transform="translate(883.8 473.38) rotate(78.56)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-3" transform="translate(887.1 488.74) rotate(82.44)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-4" transform="translate(890.8 519.08) rotate(86.28)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(891.77 534.76) rotate(88.88)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(892.03 550.44) rotate(91.46)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(891.59 566.13) rotate(94.05)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(890.43 581.74) rotate(96.67)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-1" transform="translate(888.82 597.18) rotate(100.53)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-1" transform="translate(883.3 626.99) rotate(106)"><tspan x="0" y="0">o</tspan></text>
+    <text class="cls-1" transform="translate(873.24 660.52) rotate(110.26)"><tspan x="0" y="0">l</tspan></text>
+    <text class="cls-1" transform="translate(868.09 675.31) rotate(114.5)"><tspan x="0" y="0">u</tspan></text>
+    <text class="cls-1" transform="translate(853.51 707.04) rotate(120.24)"><tspan x="0" y="0">ç</tspan></text>
+    <text class="cls-1" transform="translate(836.23 736.55) rotate(125.92)"><tspan x="0" y="0">õ</tspan></text>
+    <text class="cls-1" transform="translate(815.75 764.66) rotate(131.57)"><tspan x="0" y="0">e</tspan></text>
+    <text class="cls-1" transform="translate(792.7 790.39) rotate(136.82)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-1" transform="translate(770.18 811.09) rotate(140.54)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-1" transform="translate(758.47 821.14) rotate(144.72)"><tspan x="0" y="0">d</tspan></text>
+    <text class="cls-1" transform="translate(728.38 841.88) rotate(148.92)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-1" transform="translate(715.13 850.23) rotate(153.1)"><tspan x="0" y="0">g</tspan></text>
+    <text class="cls-1" transform="translate(682.36 866.35) rotate(157.29)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-1" transform="translate(667.78 872.52) rotate(160.52)"><tspan x="0" y="0">t</tspan></text>
+    <text class="cls-1" transform="translate(645.1 880.73) rotate(165.37)"><tspan x="0" y="0">a</tspan></text>
+    <text class="cls-1" transform="translate(609.63 889.53) rotate(169.54)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-1" transform="translate(594.18 892.56) rotate(173.21)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-4" transform="translate(563.77 895.87) rotate(176.84)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(548.03 896.67) rotate(179.09)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(532.34 896.84) rotate(-178.27)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(516.66 896.32) rotate(-175.81)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(500.97 895.12) rotate(-173.33)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-3" transform="translate(485.55 893.5) rotate(-169.68)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-3" transform="translate(455.64 888.07) rotate(-164.47)"><tspan x="0" y="0">o</tspan></text>
+    <text class="cls-3" transform="translate(422.01 878.3) rotate(-160.4)"><tspan x="0" y="0">l</tspan></text>
+    <text class="cls-3" transform="translate(407.15 873.3) rotate(-156.33)"><tspan x="0" y="0">u</tspan></text>
+    <text class="cls-3" transform="translate(375.19 859.18) rotate(-150.77)"><tspan x="0" y="0">ç</tspan></text>
+    <text class="cls-3" transform="translate(345.36 842.41) rotate(-145.23)"><tspan x="0" y="0">õ</tspan></text>
+    <text class="cls-3" transform="translate(316.81 822.49) rotate(-139.66)"><tspan x="0" y="0">e</tspan></text>
+    <text class="cls-3" transform="translate(290.6 800) rotate(-134.42)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-3" transform="translate(269.43 777.95) rotate(-130.68)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-3" transform="translate(259.12 766.45) rotate(-126.44)"><tspan x="0" y="0">d</tspan></text>
+    <text class="cls-3" transform="translate(237.81 736.8) rotate(-122.15)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-3" transform="translate(229.2 723.71) rotate(-117.84)"><tspan x="0" y="0">g</tspan></text>
+    <text class="cls-3" transform="translate(212.56 691.22) rotate(-113.49)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-3" transform="translate(206.21 676.77) rotate(-110.13)"><tspan x="0" y="0">t</tspan></text>
+    <text class="cls-3" transform="translate(197.74 654.21) rotate(-105.05)"><tspan x="0" y="0">a</tspan></text>
+    <text class="cls-3" transform="translate(188.71 618.84) rotate(-100.67)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-3" transform="translate(185.62 603.43) rotate(-96.79)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-4" transform="translate(182.32 573.05) rotate(-92.96)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(181.63 557.28) rotate(-90.95)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(181.51 541.69) rotate(-87.79)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(182.16 526.02) rotate(-85.18)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-4" transform="translate(183.53 510.39) rotate(-82.56)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-1" transform="translate(185.35 494.96) rotate(-78.7)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-1" transform="translate(191.26 465.24) rotate(-73.22)"><tspan x="0" y="0">o</tspan></text>
+    <text class="cls-1" transform="translate(201.78 431.86) rotate(-68.97)"><tspan x="0" y="0">l</tspan></text>
+    <text class="cls-1" transform="translate(207.13 417.12) rotate(-64.73)"><tspan x="0" y="0">u</tspan></text>
+    <text class="cls-1" transform="translate(222.12 385.62) rotate(-59)"><tspan x="0" y="0">ç</tspan></text>
+    <text class="cls-1" transform="translate(239.79 356.34) rotate(-53.33)"><tspan x="0" y="0">õ</tspan></text>
+    <text class="cls-1" transform="translate(260.66 328.48) rotate(-47.69)"><tspan x="0" y="0">e</tspan></text>
+    <text class="cls-1" transform="translate(284.05 303.05) rotate(-42.43)"><tspan x="0" y="0">s</tspan></text>
+    <text class="cls-1" transform="translate(306.81 282.66) rotate(-38.72)"><tspan x="0" y="0"> </tspan></text>
+    <text class="cls-1" transform="translate(318.69 272.73) rotate(-34.53)"><tspan x="0" y="0">d</tspan></text>
+    <text class="cls-1" transform="translate(349.01 252.41) rotate(-30.35)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-1" transform="translate(362.39 244.22) rotate(-26.15)"><tspan x="0" y="0">g</tspan></text>
+    <text class="cls-1" transform="translate(395.36 228.53) rotate(-21.96)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-1" transform="translate(410.01 222.55) rotate(-18.74)"><tspan x="0" y="0">t</tspan></text>
+    <text class="cls-1" transform="translate(432.82 214.62) rotate(-13.89)"><tspan x="0" y="0">a</tspan></text>
+    <text class="cls-1" transform="translate(468.37 206.29) rotate(-9.73)"><tspan x="0" y="0">i</tspan></text>
+    <text class="cls-1" transform="translate(483.88 203.46) rotate(-6.05)"><tspan x="0" y="0">s</tspan></text>
+    </g>
+    <path class="cls-5" d="M643.43,497.66l-188.16,115.15h63.41l-147.71,215.52c12.43,7.33,25.38,13.87,38.78,19.53l261.6-235.05,128.16-115.15h-156.09ZM468.48,561.67h16.38l188.16-115.15h-51.34s-9.98,0-9.98,0l90.61-169.17,5.6-10.45c-14.28-8.79-29.27-16.51-44.88-23.06l-157.64,153.83-50.05,48.84-118,115.16h131.15ZM782.93,126.83l-62.46,60.95c7.81,4.01,15.47,8.27,22.98,12.77l39.48-73.72ZM273.96,969.88l75.29-67.65c-7.08-3.72-14.04-7.63-20.87-11.76l-54.43,79.41Z"/>
+    <g class="anel">
+    <path class="cls-2" d="M158.47,526.69s-.07,0-.1.01c-.04,0-.08.01-.12.02-.04,0-.08.02-.11.03-.03,0-.07.02-.1.03-.04.01-.07.03-.11.04-.03.01-.07.02-.1.04-.03.01-.07.03-.1.05-.03.02-.07.03-.1.05-.03.02-.06.04-.09.05-.03.02-.07.04-.1.06-.03.02-.07.05-.1.07-.03.02-.05.04-.08.06-.12.1-.22.2-.32.32-.02.03-.04.05-.06.08-.02.03-.05.07-.07.1-.02.03-.04.07-.06.1-.02.03-.04.06-.05.09-.02.03-.03.07-.05.1-.02.03-.03.07-.05.1-.01.03-.02.07-.04.1-.01.04-.03.07-.04.11-.01.03-.02.07-.03.1,0,.04-.02.07-.03.11,0,.04-.01.08-.02.12,0,.03-.01.07-.01.1,0,.07-.01.15-.01.22v9.49c0,1.26,1.02,2.27,2.27,2.27s2.27-1.02,2.27-2.27v-4l7.8,7.8c.89.89,2.33.89,3.21,0,.44-.44.67-1.03.67-1.61s-.22-1.16-.67-1.61l-7.8-7.8h4c1.26,0,2.27-1.02,2.27-2.27s-1.02-2.27-2.27-2.27h-9.49c-.07,0-.15,0-.22.01Z"/>
+    <path class="cls-2" d="M554.42,177.9s0-.07-.01-.1c0-.04-.01-.08-.02-.12,0-.04-.02-.08-.03-.11,0-.03-.02-.07-.03-.1-.01-.04-.03-.07-.04-.11-.01-.03-.02-.07-.04-.1-.01-.03-.03-.07-.05-.1-.02-.03-.03-.07-.05-.1-.02-.03-.04-.06-.05-.09-.02-.03-.04-.07-.06-.1-.02-.03-.05-.07-.07-.1-.02-.03-.04-.05-.06-.08-.1-.12-.2-.22-.32-.32-.03-.02-.05-.04-.08-.06-.03-.02-.07-.05-.1-.07-.03-.02-.07-.04-.1-.06-.03-.02-.06-.04-.09-.05-.03-.02-.07-.03-.1-.05-.03-.02-.07-.03-.1-.05-.03-.01-.07-.02-.1-.04-.04-.01-.07-.03-.11-.04-.03-.01-.07-.02-.1-.03-.04,0-.07-.02-.11-.03-.04,0-.08-.01-.12-.02-.03,0-.07-.01-.1-.01-.07,0-.15-.01-.22-.01h-9.49c-1.26,0-2.27,1.02-2.27,2.27s1.02,2.27,2.27,2.27h4l-7.8,7.8c-.89.89-.89,2.33,0,3.21.44.44,1.03.67,1.61.67s1.16-.22,1.61-.67l7.8-7.8v4c0,1.26,1.02,2.27,2.27,2.27s2.27-1.02,2.27-2.27v-9.49c0-.07,0-.15-.01-.22Z"/>
+    <path class="cls-2" d="M916.84,564.81s.06-.02.1-.03c.04-.01.08-.02.12-.03.04-.01.07-.03.11-.04.03-.01.07-.02.1-.04.04-.02.07-.03.1-.05.03-.02.06-.03.1-.05.03-.02.06-.04.09-.06.03-.02.06-.04.1-.06.03-.02.06-.04.08-.07.03-.02.06-.05.09-.07.03-.03.06-.06.09-.09.02-.02.05-.04.07-.07.1-.11.19-.23.27-.36.02-.03.03-.06.05-.09.02-.04.04-.07.06-.11.02-.03.03-.07.05-.11.01-.03.03-.07.04-.1.01-.04.02-.07.04-.11.01-.03.02-.07.03-.1,0-.03.02-.07.02-.11,0-.04.02-.07.02-.11,0-.03,0-.07.01-.11,0-.04.01-.08.01-.12,0-.04,0-.08,0-.12,0-.03,0-.07,0-.1,0-.07,0-.15-.02-.22l-1.22-9.41c-.16-1.24-1.3-2.12-2.55-1.96s-2.12,1.3-1.96,2.55l.52,3.97-8.74-6.73c-.99-.77-2.42-.58-3.19.41-.38.5-.53,1.1-.45,1.68s.37,1.12.87,1.51l8.74,6.73-3.97.52c-1.24.16-2.12,1.3-1.96,2.55s1.3,2.12,2.55,1.96l9.41-1.22c.07,0,.15-.02.22-.04Z"/>
+    <path class="cls-2" d="M519.04,921.45s.03.06.05.09c.02.04.04.07.06.11.02.03.04.07.06.1.02.03.04.06.06.09.02.03.05.06.07.09.02.03.04.06.07.08.02.03.05.05.08.08.03.03.05.05.08.08.03.02.05.05.08.07.03.02.06.05.09.07.03.02.07.05.1.07.03.02.05.04.08.05.13.08.26.14.41.19.03.01.06.02.09.03.04.01.08.03.12.04.04,0,.07.02.11.02.04,0,.07.02.11.02.04,0,.08,0,.11.01.04,0,.07,0,.11.01.04,0,.07,0,.11,0,.04,0,.08,0,.12,0,.04,0,.07,0,.11,0,.04,0,.08,0,.12-.01.04,0,.08-.01.12-.02.03,0,.07-.01.1-.02.07-.02.14-.04.22-.06l8.94-3.17c1.18-.42,1.8-1.72,1.38-2.9s-1.72-1.8-2.9-1.38l-3.77,1.34,4.74-9.96c.54-1.13.06-2.49-1.08-3.03-.57-.27-1.19-.28-1.74-.09s-1.02.6-1.29,1.16l-4.74,9.96-1.34-3.77c-.42-1.18-1.72-1.8-2.9-1.38-1.18.42-1.8,1.72-1.38,2.9l3.17,8.94c.03.07.05.14.09.21Z"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title data-i18n="meta.titulo">Super | Marketing de Alta Performance</title>
+  <meta name="description" data-i18n-content="meta.descricao" content="Estratégia, design e performance em um único time.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <button class="menu-botao" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-principal">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="#inicio" class="logo">
+      <!-- até 768px usa o Logotipo 1.3; acima disso, o 1.4 -->
+      <picture>
+        <source media="(max-width:768px)" srcset="IMG/Logotipo%201.3.svg">
+        <img src="IMG/Logotipo%201.4.svg" alt="Super">
+      </picture>
+    </a>
+    <nav class="menu" id="menu-principal" data-i18n-aria-label="menu.rotulo" aria-label="Principal">
+      <a href="#inicio" class="ativo" data-i18n="menu.inicio">Início</a>
+      <a href="#sobre" data-i18n="menu.sobre">Sobre</a>
+      <a href="#solucoes" data-i18n="menu.solucoes">Soluções</a>
+      <a href="#portfolio" data-i18n="menu.portfolio">Portfólio</a>
+      <a href="#contato" data-i18n="menu.contato">Contato</a>
+    </nav>
+    <!-- o seletor de idioma é criado aqui dentro pelo idiomas.js -->
+    <div class="topo-direita">
+      <span class="topo-redes" data-i18n="topo.complemento">soluções<br>digitais</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO + SOBRE: a luz roxa passa pelo fundo das duas seções -->
+    <div class="luz-area">
+    <div class="luz-roxa" aria-hidden="true">
+      <span class="cometa"></span>
+      <span class="cometa cometa-2"></span>
+    </div>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <canvas class="hero-ondas" aria-hidden="true"></canvas>
+      <h1 data-i18n="hero.titulo">Transforme Seu Negócio com<br><strong>Marketing de <em>Alta Performance</em></strong></h1>
+      <p class="hero-box" data-i18n="hero.caixa">
+        <strong>Soluções completas</strong> em marketing digital, design e performance para escalar o seu negócio.
+      </p>
+      <a class="btn-cta" href="https://wa.me/5583981665363" target="_blank" rel="noopener">
+        <img src="IMG/SETA BOTÃO.svg" alt="">
+        <span class="btn-cta-texto" data-i18n="hero.cta">Quero atrair<br>mais clientes!</span>
+      </a>
+    </section>
+
+    <!-- FAIXA DE NÚMEROS: o script.js faz as cópias que deixam a passagem infinita -->
+    <div class="faixa">
+      <div class="faixa-trilho">
+        <ul class="faixa-grupo">
+          <li data-i18n="faixa.clientes">+300 clientes atendidos</li>
+          <li data-i18n="faixa.faturamento">+R$ 2 milhões faturados em projetos de performance</li>
+          <li data-i18n="faixa.anos">+6 anos de mercado</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+      <div class="sobre-texto">
+        <h2 data-i18n="sobre.titulo">Não fazemos marketing.<br><span>Construímos máquinas de crescimento.</span></h2>
+        <div class="sobre-box">
+          <p data-i18n="sobre.texto">A Super nasceu para resolver um problema que toda empresa enfrenta: <strong>marketing bonito que não vende.</strong></p>
+          <p class="destaque" data-i18n="sobre.destaque">Unimos estratégia, design e performance em um único time, para que cada peça, cada campanha e cada ação trabalhem por um só objetivo, o seu resultado.</p>
+        </div>
+        <div class="btn-sobre-area">
+          <a class="btn-cta" href="https://wa.me/5583981665363" target="_blank" rel="noopener">
+            <img src="IMG/SETA BOTÃO.svg" alt="">
+            <span class="btn-cta-texto" data-i18n="sobre.botao">Conhecer a Super</span>
+          </a>
+          <small data-i18n="sobre.aviso">Clique e descubra quem somos.</small>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- SOLUÇÕES -->
+    <div id="solucoes" class="carrossel" data-i18n-aria-roledescription="carrossel.tipo" aria-roledescription="carrossel">
+      <div class="trilho">
+      <section class="painel roxo pilar-estrategia" id="estrategia">
+        <button class="seta" data-dir="-1" data-i18n-aria-label="carrossel.anterior" aria-label="Anterior">&#8249;</button>
+        <div class="painel-corpo">
+          <small data-i18n="estrategia.chamada">Planejamento &amp;<br>posicionamento de marca</small>
+          <h2 data-i18n="estrategia.titulo">estratégia</h2>
+          <p data-i18n="estrategia.texto">Social Media +&nbsp;planejamento estratégico +&nbsp;gestão de redes sociais +&nbsp;calendário editorial +&nbsp;conteúdo de autoridade</p>
+        </div>
+        <button class="seta" data-dir="1" data-i18n-aria-label="carrossel.proximo" aria-label="Próximo">&#8250;</button>
+      </section>
+
+      <section class="painel escuro pilar-branding" id="branding">
+        <button class="seta" data-dir="-1" data-i18n-aria-label="carrossel.anterior" aria-label="Anterior">&#8249;</button>
+        <div class="painel-corpo">
+          <small data-i18n="branding.chamada">Identidade &amp;<br>percepção de marca</small>
+          <h2 data-i18n="branding.titulo">branding</h2>
+          <p data-i18n="branding.texto">Identidade visual +&nbsp;design gráfico +&nbsp;direção de arte +&nbsp;materiais institucionais +&nbsp;comunicação visual</p>
+        </div>
+        <button class="seta" data-dir="1" data-i18n-aria-label="carrossel.proximo" aria-label="Próximo">&#8250;</button>
+      </section>
+
+      <section class="painel claro pilar-performance" id="performance">
+        <button class="seta" data-dir="-1" data-i18n-aria-label="carrossel.anterior" aria-label="Anterior">&#8249;</button>
+        <div class="painel-corpo">
+          <small data-i18n="performance.chamada">Resultado &amp;<br>crescimento no digital</small>
+          <h2 data-i18n="performance.titulo">performance</h2>
+          <p data-i18n="performance.texto">Redes sociais +&nbsp;campanhas +&nbsp;gestão de tráfego +&nbsp;conteúdo de autoridade +&nbsp;geração de leads</p>
+        </div>
+        <button class="seta" data-dir="1" data-i18n-aria-label="carrossel.proximo" aria-label="Próximo">&#8250;</button>
+      </section>
+
+      <section class="painel roxo pilar-tecnologia" id="tecnologia">
+        <button class="seta" data-dir="-1" data-i18n-aria-label="carrossel.anterior" aria-label="Anterior">&#8249;</button>
+        <div class="painel-corpo">
+          <small data-i18n="tecnologia.chamada">Presença &amp;<br>soluções digitais</small>
+          <h2 data-i18n="tecnologia.titulo">tecnologia</h2>
+          <p data-i18n="tecnologia.texto">Sites institucionais +&nbsp;landing pages +&nbsp;e-commerce +&nbsp;produtos digitais +&nbsp;SaaS +&nbsp;soluções personalizadas</p>
+        </div>
+        <button class="seta" data-dir="1" data-i18n-aria-label="carrossel.proximo" aria-label="Próximo">&#8250;</button>
+      </section>
+
+      <section class="painel escuro pilar-audiovisual" id="audiovisual">
+        <button class="seta" data-dir="-1" data-i18n-aria-label="carrossel.anterior" aria-label="Anterior">&#8249;</button>
+        <div class="painel-corpo">
+          <small data-i18n="audiovisual.chamada">Produção &amp;<br>comunicação visual</small>
+          <h2 data-i18n="audiovisual.titulo">audiovisual</h2>
+          <p data-i18n="audiovisual.texto">Produção de vídeos +&nbsp;captação profissional +&nbsp;edição +&nbsp;vídeos comerciais +&nbsp;conteúdo para redes sociais</p>
+        </div>
+        <button class="seta" data-dir="1" data-i18n-aria-label="carrossel.proximo" aria-label="Próximo">&#8250;</button>
+      </section>
+      </div>
+    </div>
+
+    <!-- SOLUÇÃO + CLIENTES + FEEDBACKS: fundo da hero bem suave, com os cometas passando atrás das três -->
+    <div class="fundo-ondas">
+    <div class="fundo-camadas" aria-hidden="true">
+      <canvas class="hero-ondas"></canvas>
+    </div>
+    <div class="luz-roxa" aria-hidden="true">
+      <span class="cometa"></span>
+      <span class="cometa cometa-2"></span>
+    </div>
+
+    <!-- SOLUÇÃO -->
+    <section id="operacao" class="solucao">
+      <h2 data-i18n="solucao.titulo">Operação completa, do<br>diagnóstico até às vendas.</h2>
+      <p data-i18n="solucao.texto1">Sua empresa não precisa contratar vários profissionais para ter uma operação de marketing completa, estratégica e orientada a resultados.</p>
+      <p data-i18n="solucao.texto2">A Super integra estratégia, branding, audiovisual, performance e tecnologia em uma única parceria, reunindo tudo o que seu negócio precisa para crescer.</p>
+      <a class="btn-cta" href="https://wa.me/5583981665363" target="_blank" rel="noopener" data-i18n-aria-label="solucao.cta-rotulo" aria-label="Quero ter resultado: falar no WhatsApp">
+        <img src="IMG/SETA BOTÃO.svg" alt="">
+        <span class="btn-cta-texto" data-i18n="solucao.cta">Quero ter<br>resultado.</span>
+      </a>
+    </section>
+
+    <!-- CLIENTES: logos em IMG/clientes/. O --h é a altura de cada logo; o script.js faz as cópias da passagem infinita -->
+    <section id="clientes" class="clientes">
+      <h2 data-i18n="clientes.titulo">Empresas que confiaram em nosso trabalho.</h2>
+      <div class="clientes-faixa">
+        <ul class="clientes-grupo">
+          <li><img loading="lazy" decoding="async" style="--h:50px" src="IMG/clientes/nubia.png" alt="Núbia Móveis"></li>
+          <li><img loading="lazy" decoding="async" style="--h:62px" src="IMG/clientes/minerva.png" alt="Minerva Assessoria e Consultoria"></li>
+          <li><img loading="lazy" decoding="async" style="--h:48px" src="IMG/clientes/oliveira.png" alt="Oliveira Advocacia e Consultoria"></li>
+          <li><img loading="lazy" decoding="async" style="--h:76px" src="IMG/clientes/menor-preco.png" alt="Drogaria Menor Preço"></li>
+          <li><img loading="lazy" decoding="async" style="--h:72px" src="IMG/clientes/dantas.png" alt="Drogaria Dantas"></li>
+          <li><img loading="lazy" decoding="async" style="--h:56px" src="IMG/clientes/digital-insider.png" alt="Digital Insider"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FEEDBACKS: os dados de cada pessoa ficam no começo do feedbacks.js -->
+    <section id="feedbacks" class="feedbacks">
+      <div class="feedbacks-texto">
+        <h2 data-i18n="feedbacks.titulo"><span>Veja os feedbacks</span> de alguns<br>profissionais parceiros<br>da Super.</h2>
+        <p data-i18n="feedbacks.texto">Empresas, marcas pessoais e infoprodutores que colocaram o projeto em nossa mão.</p>
+      </div>
+      <!-- os cartões são criados pelo feedbacks.js; o player entra no cartão aberto -->
+      <div class="fb-palco" role="group" data-i18n-aria-label="feedbacks.rotulo" aria-label="Feedbacks de clientes">
+        <div class="fb-player" hidden>
+          <button class="fb-play" type="button" data-i18n-aria-label="feedbacks.tocar" aria-label="Tocar áudio do feedback"></button>
+          <span class="fb-onda" aria-hidden="true"></span>
+          <span class="fb-duracao"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO: os cartões são criados pelo portfolio.js, a partir da lista no começo dele -->
+    <section id="portfolio" class="portfolio" data-i18n-aria-label="portfolio.rotulo" aria-label="Portfólio">
+      <div class="pf-pilha"></div>
+    </section>
+
+    <!-- PROCESSOS: as etapas são criadas pelo processos.js, onde ficam os textos delas -->
+    <section id="processos" class="processos">
+      <div class="processos-topo">
+        <h2 data-i18n="processos.titulo"><span>Processos definidos.</span><br><span>Comunicação transparente.</span><br><span>Resultados acompanhados.</span></h2>
+        <p data-i18n="processos.texto">Do primeiro diagnóstico à entrega, cada etapa tem objetivos, prazos e responsáveis definidos. Você acompanha a evolução do projeto, sabe o que está sendo feito e quais são os próximos passos. Sem improvisos, sem ruídos e sem surpresas.</p>
+      </div>
+      <ol class="pc-lista"></ol>
+    </section>
+    </div>
+
+    <!-- CTA FINAL: o link do botão fica no rodape.js -->
+    <section id="contato" class="cta-final">
+      <h2>
+        <span data-i18n="cta.linha1">Vamos construir sua</span>
+        <span class="cta-caixa">
+          <span class="cta-caixa-texto" data-i18n="cta.linha2">máquina de crescimento?</span>
+          <i class="cta-canto" aria-hidden="true"></i><i class="cta-canto" aria-hidden="true"></i><i class="cta-canto" aria-hidden="true"></i><i class="cta-canto" aria-hidden="true"></i>
+        </span>
+      </h2>
+      <a class="btn-cta" href="https://wa.me/5583981665363" target="_blank" rel="noopener" data-i18n-aria-label="cta.rotulo" aria-label="Quero atrair mais clientes: falar no WhatsApp">
+        <img src="IMG/SETA BOTÃO.svg" alt="">
+        <span class="btn-cta-texto" data-i18n="hero.cta">Quero atrair<br>mais clientes!</span>
+      </a>
+    </section>
+  </main>
+
+  <!-- RODAPÉ: as colunas são criadas pelo rodape.js, onde ficam todos os textos e links -->
+  <footer class="rodape">
+    <nav class="rodape-grade" data-i18n-aria-label="rodape.rotulo" aria-label="Rodapé"></nav>
+  </footer>
+
+  <a class="whats" href="https://wa.me/5583981665363" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <img src="IMG/whatsapp.svg" alt="">
+  </a>
+  <script src="traducoes.js"></script>
+  <script src="feedbacks.js"></script>
+  <script src="portfolio.js"></script>
+  <script src="processos.js"></script>
+  <script src="rodape.js"></script>
+  <script src="idiomas.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
