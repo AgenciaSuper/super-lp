@@ -317,6 +317,35 @@
       </div>
     </section>
 
+    <!-- QUEM SOMOS (da página Sobre): apresenta a empresa antes do fundador -->
+    <section id="quem-somos" class="sp-quem">
+      <!-- raio com as linhas de construção (já vêm desenhadas na imagem). No computador ele fica grande,
+           atrás do conteúdo, passando um pouco pela abertura e pelo fundador; no celular, fica acima do texto -->
+      <div class="sp-raio" aria-hidden="true">
+        <span class="sp-raio-brilho"></span>   <!-- brilho roxo que acende com o mouse -->
+        <!-- versão com fundo transparente (a original, isotipo.grid.webp, tem fundo preto) -->
+        <img src="IMG/isotipo.grid-transparente.webp" alt="" loading="lazy">
+        <span class="sp-raio-alvo"></span>     <!-- área invisível no formato do raio, que percebe o mouse -->
+      </div>
+
+      <div class="sp-quem-texto">
+        <h2 data-i18n="pgsobre.quem.titulo">Quem é a Super?</h2>
+        <p data-i18n="pgsobre.quem.texto1">A SUPER Soluções Digitais é uma agência que integra diferentes especialidades do universo digital em uma única operação.</p>
+        <p data-i18n="pgsobre.quem.texto2">Atuamos desde a construção da identidade e do posicionamento de marcas até o desenvolvimento de plataformas digitais, produção audiovisual e campanhas de performance.</p>
+        <p data-i18n="pgsobre.quem.texto3">Trabalhamos com empresas e marcas pessoais em diferentes momentos: desde quem está começando e precisa construir uma presença profissional até negócios que desejam se reposicionar, fortalecer seu posicionamento e ampliar seus resultados.</p>
+
+        <!-- NÚMEROS: para trocar, mude o <strong> (número) e o texto em traducoes.js.
+             Para adicionar um card, copie um <li> inteiro. O 4º (+300 clientes) já está pronto logo abaixo:
+             é só apagar as marcas de comentário que estão no começo e no fim da linha dele. -->
+        <ul class="sp-numeros" data-i18n-aria-label="pgsobre.numeros.rotulo" aria-label="A Super em números">
+          <li><strong>+6</strong><span data-i18n="pgsobre.numero.anos">anos de<br>experiência</span></li>
+          <li><strong>+5</strong><span data-i18n="pgsobre.numero.pilares">pilares de<br>atuação</span></li>
+          <li><strong>360°</strong><span data-i18n="pgsobre.numero.visao">visão<br>integrada</span></li>
+          <!-- <li><strong>+300</strong><span data-i18n="pgsobre.numero.clientes">clientes<br>atendidos</span></li> -->
+        </ul>
+      </div>
+    </section>
+
     <!-- FUNDADOR (da página Sobre): o rosto por trás da Super -->
     <section id="fundador" class="sp-fundador">
       <div class="sp-foto">
