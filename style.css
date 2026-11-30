@@ -1115,6 +1115,7 @@ a.rp-item:hover{color:var(--branco);transform:translateX(3px)}
 
 /* sobre: atuação. Seção do mapa do Brasil, por cima do fundo de ondas e cometas */
 .atuacao{position:relative;z-index:2;padding:110px 0 40px}
+.feedbacks + .atuacao{padding-top:0} /* landing page: o mapa vem logo depois dos feedbacks, que já têm espaço embaixo */
 /* --mapa-tam: largura (e altura) do mapa. Para um mapa maior ou menor, mude o 1100px */
 .atuacao-palco{--mapa-tam:min(1100px,92vw);position:relative;width:var(--mapa-tam);margin:0 auto}
 
@@ -1195,6 +1196,7 @@ a.rp-item:hover{color:var(--branco);transform:translateX(3px)}
    (ele encostaria nos pinos de PA, DF e GO), então ele sai de cima do mapa e vira um bloco normal acima dele */
 @media(max-width:1000px){
   .atuacao{padding:80px 6vw 24px}
+  .feedbacks + .atuacao{padding-top:0}
   .atuacao-palco{--mapa-tam:100%;width:auto;max-width:700px}
   .atuacao-texto{position:static;width:auto;transform:none;padding:0;margin-bottom:24px;pointer-events:auto}
   .atuacao-texto h2{font-size:clamp(1.5rem,4vw,2rem)}

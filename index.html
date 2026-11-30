@@ -197,6 +197,50 @@
       </div>
     </section>
 
+    <!-- ATUAÇÃO: mapa do Brasil com os estados atendidos -->
+    <section id="atuacao" class="atuacao">
+      <div class="atuacao-palco">
+        <!-- no computador o texto fica sobre o mapa (a posição se ajusta no style.css, em --texto-x e --texto-y);
+             no celular, acima dele -->
+        <div class="atuacao-texto">
+          <h2 data-i18n="pgsobre.atuacao.titulo">Onde sua marca estiver,<br>a Super pode chegar.</h2>
+          <p data-i18n="pgsobre.atuacao.texto">Nossa atuação já ultrapassou fronteiras regionais, conectando a Super a empresas e projetos em diferentes partes do Brasil. Com uma operação digital e soluções integradas, estamos preparados para atender novos mercados e construir parcerias em todo o território nacional.</p>
+        </div>
+
+        <!-- PINOS DOS ESTADOS: cada pino fica onde dizem o --x e o --y, em porcentagem do mapa.
+             --x: 0% = borda esquerda do mapa, 100% = borda direita. Aumente para ir para a direita.
+             --y: 0% = borda de cima, 100% = borda de baixo. Aumente para descer.
+             Para achar o lugar de uma cidade pela longitude e latitude, a conta está no começo do mapa.js.
+             Classes extras:  pino--esq  = sigla do lado esquerdo do pino
+                              pino--linha = sigla mais afastada, ligada ao pino por uma linha fina
+             Para adicionar um estado, copie uma linha inteira e troque o --x, o --y, o aria-label e a sigla
+             (e acrescente o nome na lista logo abaixo do mapa). -->
+        <div class="mapa" role="group" data-i18n-aria-label="pgsobre.atuacao.rotulo" aria-label="Estados atendidos pela Super">
+          <!-- os pontos do mapa são desenhados aqui pelo mapa.js -->
+          <canvas class="mapa-pontos" aria-hidden="true"></canvas>
+          <span class="pino"                    style="--x:55%;--y:24%" tabindex="0" role="img" aria-label="Pará"><span class="pino-sigla" aria-hidden="true">PA</span></span>
+          <span class="pino pino--esq"          style="--x:88%;--y:27%" tabindex="0" role="img" aria-label="Ceará"><span class="pino-sigla" aria-hidden="true">CE</span></span>
+          <span class="pino"                    style="--x:95%;--y:28%" tabindex="0" role="img" aria-label="Rio Grande do Norte"><span class="pino-sigla" aria-hidden="true">RN</span></span>
+          <span class="pino"                    style="--x:95%;--y:32%" tabindex="0" role="img" aria-label="Paraíba"><span class="pino-sigla" aria-hidden="true">PB</span></span>
+          <span class="pino"                    style="--x:92%;--y:36%" tabindex="0" role="img" aria-label="Pernambuco"><span class="pino-sigla" aria-hidden="true">PE</span></span>
+          <span class="pino"                    style="--x:67%;--y:54%" tabindex="0" role="img" data-i18n-aria-label="pgsobre.atuacao.df" aria-label="Distrito Federal"><span class="pino-sigla" aria-hidden="true">DF</span></span>
+          <span class="pino"                    style="--x:60%;--y:56%" tabindex="0" role="img" aria-label="Goiás"><span class="pino-sigla" aria-hidden="true">GO</span></span>
+          <span class="pino"                    style="--x:75%;--y:61%" tabindex="0" role="img" aria-label="Minas Gerais"><span class="pino-sigla" aria-hidden="true">MG</span></span>
+          <span class="pino pino--linha"        style="--x:65%;--y:70%" tabindex="0" role="img" aria-label="São Paulo"><span class="pino-sigla" aria-hidden="true">SP</span></span>
+          <span class="pino pino--esq pino--linha" style="--x:57%;--y:77%" tabindex="0" role="img" aria-label="Paraná"><span class="pino-sigla" aria-hidden="true">PR</span></span>
+          <span class="pino pino--esq pino--linha" style="--x:60%;--y:83%" tabindex="0" role="img" aria-label="Santa Catarina"><span class="pino-sigla" aria-hidden="true">SC</span></span>
+          <span class="pino pino--esq"          style="--x:52%;--y:90%" tabindex="0" role="img" aria-label="Rio Grande do Sul"><span class="pino-sigla" aria-hidden="true">RS</span></span>
+        </div>
+
+        <!-- lista com os nomes: só aparece em telas pequenas, onde as siglas do mapa ficam escondidas -->
+        <ul class="mapa-lista" aria-hidden="true">
+          <li>Pará</li><li>Ceará</li><li>Rio Grande do Norte</li><li>Paraíba</li><li>Pernambuco</li>
+          <li data-i18n="pgsobre.atuacao.df">Distrito Federal</li><li>Goiás</li><li>Minas Gerais</li>
+          <li>São Paulo</li><li>Paraná</li><li>Santa Catarina</li><li>Rio Grande do Sul</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- PORTFÓLIO: os cartões são criados pelo portfolio.js, a partir da lista no começo dele -->
     <section id="portfolio" class="portfolio" data-i18n-aria-label="portfolio.rotulo" aria-label="Portfólio">
       <div class="pf-pilha"></div>
@@ -243,5 +287,6 @@
   <script src="rodape.js"></script>
   <script src="idiomas.js"></script>
   <script src="script.js"></script>
+  <script src="mapa.js"></script> <!-- pontos do mapa da seção Atuação -->
 </body>
 </html>
