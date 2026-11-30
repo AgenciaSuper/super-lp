@@ -126,6 +126,7 @@ const FEEDBACKS = [
   // ---------- Abrir e fechar os cartões ----------
   function abrir(i) {
     if (aberto === i) return;
+    document.querySelector('.fb-dica')?.classList.add('vista'); // já entendeu: a dica some
     audio.pause();
     aberto = i;
     cartoes.forEach((cartao, n) => cartao.classList.toggle('aberto', n === i));

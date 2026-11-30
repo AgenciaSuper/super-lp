@@ -70,6 +70,7 @@ const TRADUCOES = {
 
     'feedbacks.titulo': '<span>Veja os feedbacks</span> de alguns<br>profissionais parceiros<br>da Super.',
     'feedbacks.texto': 'Empresas, marcas pessoais e infoprodutores que colocaram o projeto em nossa mão.',
+    'feedbacks.dica': 'Toque na foto para ver o feedback',
     'feedbacks.rotulo': 'Feedbacks de clientes',
     'feedbacks.tocar': 'Tocar áudio do feedback',
     'feedbacks.pausar': 'Pausar áudio do feedback',
@@ -454,6 +455,7 @@ const TRADUCOES = {
 
     'feedbacks.titulo': '<span>See the feedback</span> from some<br>of Super’s partner<br>professionals.',
     'feedbacks.texto': 'Companies, personal brands and infoproducers who put their project in our hands.',
+    'feedbacks.dica': 'Tap a photo to see the feedback',
     'feedbacks.rotulo': 'Client feedback',
     'feedbacks.tocar': 'Play feedback audio',
     'feedbacks.pausar': 'Pause feedback audio',
