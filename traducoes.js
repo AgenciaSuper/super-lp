@@ -8,7 +8,7 @@ const IDIOMAS = {
 
 const TRADUCOES = {
   pt: {
-    'meta.titulo': 'Super | Marketing de Alta Performance',
+    'meta.titulo': 'Super Soluções Digitais | Marketing de Alta Performance',
     'meta.descricao': 'Estratégia, design e performance em um único time.',
 
     'idioma.seletor': 'Selecionar idioma',
@@ -393,7 +393,7 @@ const TRADUCOES = {
   },
 
   en: {
-    'meta.titulo': 'Super | High-Performance Marketing',
+    'meta.titulo': 'Super Soluções Digitais | High-Performance Marketing',
     'meta.descricao': 'Strategy, design and performance in a single team.',
 
     'idioma.seletor': 'Select language',
