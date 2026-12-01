@@ -155,7 +155,9 @@ const ONDAS_INTENSIDADE = 0.018;  // maior = ondas mais fortes (0 = imagem parad
 function iniciarOndas(canvas) {
   if (menosMovimento) return; // quem pede "menos movimento" no sistema vê a imagem parada
 
-  const gl = canvas.getContext('webgl', { alpha: false });
+  // failIfMajorPerformanceCaveat: em computador sem aceleração da placa de vídeo, o navegador desenharia as ondas
+  // no processador, o que trava a página inteira. Nesse caso ele não entrega o WebGL e fica a imagem parada do CSS.
+  const gl = canvas.getContext('webgl', { alpha: false, failIfMajorPerformanceCaveat: true });
   if (!gl) return;
 
   // Este trecho roda na placa de vídeo. Para cada ponto da tela, ele calcula
@@ -317,6 +319,9 @@ function passarCometa(cometa) {
   cometa.style.setProperty('--raio', `${raio}px`);
   cometa.classList.toggle('inverso', sentido < 0);
 
+  // fora da tela: não anima, só confere de novo daqui a pouco (economiza processamento)
+  if (cometa.closest('.fora-da-tela')) { setTimeout(() => passarCometa(cometa), 1000); return; }
+
   // Aparece aos poucos, faz o trecho e some aos poucos, para a troca de rota não dar um salto
   const passagem = cometa.animate([
     { transform: `rotate(${inicio}deg)`, opacity: 0, offset: 0 },
@@ -327,6 +332,14 @@ function passarCometa(cometa) {
 
   passagem.onfinish = () => setTimeout(() => passarCometa(cometa), sortear(COMETA_PAUSA));
 }
+
+// Animações que se repetem sem parar (anel do raio, faixas de logos, pulsos, efeito de seleção) ficam pausadas
+// enquanto a seção delas está fora da tela. Sem isso o navegador recalculava a página inteira a cada quadro,
+// o que deixava o site pesado. O style.css pausa tudo dentro de .fora-da-tela.
+const observadorDeSecoes = new IntersectionObserver(entradas => {
+  entradas.forEach(e => e.target.classList.toggle('fora-da-tela', !e.isIntersecting));
+}, { rootMargin: '200px 0px' });
+document.querySelectorAll('main > *, main section, .rodape').forEach(secao => observadorDeSecoes.observe(secao));
 
 function iniciarCometas() {
   if (menosMovimento) return; // quem pede "menos movimento" no sistema vê um cometa parado

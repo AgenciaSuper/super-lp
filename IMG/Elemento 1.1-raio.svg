@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gerado a partir do Elemento 1.1.svg: só o raio, parado (o anel fica no Elemento 1.1-anel.svg) -->
+<svg id="Isotipo_circulo" data-name="Isotipo circulo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1080">
+  <defs>
+    <style>
+      /* Anel de texto e setas girando em volta do raio: mude os 14s para ajustar a velocidade (menor = mais rápido) */
+      .anel {
+        transform-origin: 536.8px 548.4px; /* centro do círculo */
+        animation: girar-anel 14s linear infinite;
+      }
+
+      @keyframes girar-anel {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .anel {
+          animation: none;
+        }
+      }
+
+      .cls-1, .cls-2 {
+        fill: #643cff;
+      }
+
+      .cls-1, .cls-3, .cls-4 {
+        font-family: Altone-SemiBold, Altone;
+        font-size: 54.2px;
+        font-weight: 600;
+      }
+
+      .cls-5 {
+        fill: url(#Gradiente_sem_nome_35);
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome_35" data-name="Gradiente sem nome 35" x1="273.96" y1="548.36" x2="799.52" y2="548.36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#50378b"/>
+      <stop offset="1" stop-color="#643cff"/>
+    </linearGradient>
+  </defs>
+  <g id="_1-2" data-name="1">
+    
+    <path class="cls-5" d="M643.43,497.66l-188.16,115.15h63.41l-147.71,215.52c12.43,7.33,25.38,13.87,38.78,19.53l261.6-235.05,128.16-115.15h-156.09ZM468.48,561.67h16.38l188.16-115.15h-51.34s-9.98,0-9.98,0l90.61-169.17,5.6-10.45c-14.28-8.79-29.27-16.51-44.88-23.06l-157.64,153.83-50.05,48.84-118,115.16h131.15ZM782.93,126.83l-62.46,60.95c7.81,4.01,15.47,8.27,22.98,12.77l39.48-73.72ZM273.96,969.88l75.29-67.65c-7.08-3.72-14.04-7.63-20.87-11.76l-54.43,79.41Z"/>
+    
+  </g>
+</svg>

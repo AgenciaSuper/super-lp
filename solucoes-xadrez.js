@@ -1,6 +1,6 @@
 // Peças de xadrez do fechamento dos problemas (solucoes.html): os pontos da imagem piscam como estrelas,
 // cada um no seu ritmo, e brilham mais quando a pessoa rola a página ou passa o mouse perto deles.
-// Os pontos abaixo foram medidos na própria imagem (IMG/solucoes-xadrez.jpg), em fração da largura e da altura:
+// Os pontos abaixo foram medidos na própria imagem (IMG/solucoes-xadrez.jpg; o site usa a cópia .webp, mais leve), em fração da largura e da altura:
 // [x, y, brilho original, 1 = estrela do fundo / 0 = nó das peças]. Se trocar a imagem por outra
 // com outro enquadramento, os pontos precisam ser medidos de novo.
 (() => {

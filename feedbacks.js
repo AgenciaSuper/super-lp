@@ -65,6 +65,8 @@ const FEEDBACKS = [
     foto.src = pessoa.foto;
     foto.alt = pessoa.nome;
     foto.draggable = false;
+    foto.loading = 'lazy'; // só baixa quando a seção chega perto da tela
+    foto.decoding = 'async';
 
     const info = document.createElement('div');
     info.className = 'fb-info';

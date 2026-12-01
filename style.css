@@ -202,17 +202,27 @@ a{color:inherit;text-decoration:none}
 }
 .hero-box{max-width:420px;font-size:.85rem;padding:16px 22px;border-radius:14px;background:rgba(75,45,255,.25);border:1px solid rgba(143,123,255,.4);
   -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)} /* desfoca o que passa atrás: ondas e cometas */
-/* selo do raio no canto inferior direito da box */
-.hero-box::after{
+/* selo do raio no canto inferior direito da box: o raio parado (::after) e o anel de texto girando por trás (::before).
+   São dois arquivos tirados do Elemento 1.1.svg. Girar o anel pelo CSS é bem mais leve do que girar por dentro do SVG
+   (lá o navegador redesenhava as 86 letras a cada quadro; aqui só gira uma imagem pronta) */
+.hero-box::before,.hero-box::after{
   content:"";position:absolute;right:0;bottom:0;
   width:80px;height:80px;
   transform:translate(50%,50%);
-  background:url("IMG/Elemento 1.1.svg") center / contain no-repeat;
+  background:url("IMG/Elemento 1.1-raio.svg") center / contain no-repeat;
   pointer-events:none;
 }
+.hero-box::before{
+  background-image:url("IMG/Elemento 1.1-anel.svg");
+  transform-origin:49.7% 50.8%; /* centro do círculo do anel (536.8, 548.4 no desenho de 1080) */
+  animation:selo-girar 14s linear infinite;
+}
+@keyframes selo-girar{from{transform:translate(50%,50%) rotate(0)}to{transform:translate(50%,50%) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.hero-box::before{animation:none}}
 /* no celular o selo fica menor e mais para dentro, para não passar da borda da tela */
 @media(max-width:768px){
-  .hero-box::after{width:64px;height:64px;transform:translate(20%,50%)}
+  .hero-box::before,.hero-box::after{width:64px;height:64px;transform:translate(20%,50%)}
+  @keyframes selo-girar{from{transform:translate(20%,50%) rotate(0)}to{transform:translate(20%,50%) rotate(360deg)}}
 }
 /* botão CTA do hero */
 .btn-cta{
@@ -2909,3 +2919,6 @@ video.fp-bloco{background:var(--preto);width:auto;max-width:100%;max-height:88vh
 /* desempenho: o navegador só monta estas seções quando chegam perto da tela (o visual não muda).
    contain-intrinsic-size: altura aproximada de cada uma enquanto não foi montada (o "auto" guarda a real depois) */
 .lp #para-quem,.lp #feedbacks,.lp #atuacao,.lp #fundador,.lp #perguntas,.lp .rodape{content-visibility:auto;contain-intrinsic-size:auto 900px}
+
+/* desempenho: animações pausadas enquanto a seção está fora da tela (o script.js marca a seção com .fora-da-tela) */
+.fora-da-tela,.fora-da-tela *,.fora-da-tela *::before,.fora-da-tela *::after{animation-play-state:paused!important}
