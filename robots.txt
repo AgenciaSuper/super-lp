@@ -1,0 +1,5 @@
+# Libera o site inteiro para o Google e outros buscadores, e mostra onde está o mapa do site
+User-agent: *
+Allow: /
+
+Sitemap: https://superdigitais.com.br/sitemap.xml

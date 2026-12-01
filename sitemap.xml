@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mapa do site para o Google: lista as páginas que devem aparecer na busca -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://superdigitais.com.br/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+</urlset>
