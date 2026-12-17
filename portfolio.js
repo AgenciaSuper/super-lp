@@ -42,8 +42,9 @@ const PROJETOS = [
       { pt: 'UI Design', en: 'UI Design' }
     ],
     midia: {
-      tipo: 'video',
-      pc: 'IMG/Site SSC Vídeo 1.mp4' // sozinho: fica repetindo
+      tipo: 'imagem',
+      pc: 'IMG/PORTFÓLIO SITE (Página inicial) SUPER (SSC 1).webp',
+      celular: 'IMG/PORTFÓLIO SITE (Página inicial) SUPER (SSC 1 celular).webp'
     },
     cor: '#ffffff',
     link: PORTFOLIO_COMPLETO
